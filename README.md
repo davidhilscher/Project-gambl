@@ -1,0 +1,1 @@
+Kelly Criterion bet-sizing calculator. Calculates ideal size to wager using the Kelly Criterion, factoring in net odds, probability of winning, and humanistic factors for practical utility (total bankroll, total assets, age, etc.)
